@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeBridge LPU | Far From Home</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brandmark">H</span><span>HomeBridge <small>LPU</small></span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  <nav id="nav">
+    <a href="#home" class="active">Home</a><a href="#buddy">Buddy</a><a href="#learn">Language help</a><a href="#community">Food & events</a><a href="#support">Support</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div><p class="eyebrow">FAR FROM HOME · YOU BELONG HERE</p><h1>A little closer<br><em>to feeling at home.</em></h1>
+  <p class="lead">Find a friendly face, learn useful campus phrases and discover community at LPU — one small step at a time.</p>
+  <div class="actions"><a class="btn primary" href="#buddy">Find my buddy <span>→</span></a><a class="btn ghost" href="#learn">Learn a phrase</a></div>
+  <p class="privacy-note">A student-support concept. Your choices stay on this demo page.</p></div>
+  <div class="hero-card"><div class="sun">✦</div><p class="eyebrow">YOUR WEEK-ONE CHECKLIST</p><h2>Welcome, friend.</h2>
+    <label class="check"><input type="checkbox"> Meet one buddy</label><label class="check"><input type="checkbox"> Save 5 useful phrases</label><label class="check"><input type="checkbox"> Explore a familiar-food option</label><label class="check"><input type="checkbox"> Find someone to ask for help</label>
+    <div class="progress"><span id="progressBar"></span></div><small id="progressText">0 of 4 steps completed</small>
+  </div>
+</section>
+<section class="stats"><div><strong>People</strong><span>Start with one connection</span></div><div><strong>Language</strong><span>Small phrases, more confidence</span></div><div><strong>Support</strong><span>Choose a human contact</span></div></section>
+<section id="buddy" class="section">
+  <div class="section-head"><p class="eyebrow">MEET SOMEONE</p><h2>You don't have to figure it out alone.</h2><p>Choose the kind of peer connection that feels comfortable. These are sample profiles for the prototype.</p></div>
+  <div class="cards three">
+    <article class="person"><div class="avatar purple">S</div><span class="tag">Senior buddy</span><h3>Suraj</h3><p>Speaks English, Hindi and Nepali. Happy to help with campus basics.</p><button class="btn small request" data-name="Suraj">Request this buddy</button></article>
+    <article class="person"><div class="avatar peach">A</div><span class="tag">Peer connection</span><h3>Amina</h3><p>Knows what the first semester can feel like. Likes small group meet-ups.</p><button class="btn small request" data-name="Amina">Request this buddy</button></article>
+    <article class="person"><div class="avatar mint">R</div><span class="tag">Local campus guide</span><h3>Rohan</h3><p>Can share practical tips about the mess, shops and getting around.</p><button class="btn small request" data-name="Rohan">Request this buddy</button></article>
+  </div>
+  <p id="buddyMsg" class="notice" role="status">Select a sample buddy to see the request confirmation.</p>
+</section>
+<section id="learn" class="section tinted">
+  <div class="section-head"><p class="eyebrow">LANGUAGE HELP</p><h2>Useful words for everyday moments.</h2><p>Choose a situation and practise a simple phrase. Audio is represented by a browser speech button where supported.</p></div>
+  <div class="phrase-tool">
+    <div><label for="situation">Choose a situation</label><select id="situation"><option value="mess">At the mess</option><option value="shop">At a shop</option><option value="hostel">At the hostel desk</option><option value="transport">Getting transport</option></select>
+      <div class="phrase-card"><span class="tag">TRY THIS PHRASE</span><h3 id="phraseEn">One plate of rice, please.</h3><p id="phraseHi">एक प्लेट चावल, कृपया।</p><small id="phraseRoman">Ek plate chawal, kripya.</small><button id="speakBtn" class="btn small">🔊 Hear phrase</button></div>
+    </div>
+    <aside class="tip"><div class="tip-icon">✦</div><h3>It's okay to ask twice.</h3><p>Speak slowly, point to a picture or show the phrase on your phone. You deserve to be understood.</p></aside>
+  </div>
+</section>
+<section id="community" class="section">
+  <div class="section-head"><p class="eyebrow">FIND YOUR COMMUNITY</p><h2>Food, festivals and familiar moments.</h2><p>Explore ideas for finding comfort and connection around campus. Details below are illustrative, not verified listings.</p></div>
+  <div class="cards two">
+    <article class="community-card"><div class="emoji">🍲</div><div><span class="tag">FOOD GUIDE</span><h3>Find a taste of home</h3><p>Ask peers about familiar groceries, ingredients and meal options near campus.</p><button class="text-btn" id="foodBtn">Show food checklist →</button></div></article>
+    <article class="community-card"><div class="emoji">🎉</div><div><span class="tag">COMMUNITY</span><h3>Make a small plan</h3><p>Start with a tea break, shared meal, cultural club or low-pressure meet-up.</p><button class="text-btn" id="eventBtn">Plan a meet-up →</button></div></article>
+  </div>
+  <div id="communityMsg" class="notice">Choose an option to see a practical next step.</div>
+</section>
+<section id="support" class="section support">
+  <div class="section-head"><p class="eyebrow">PRIVATE CHECK-IN</p><h2>How are you doing today?</h2><p>You can choose what kind of support you want. This demo does not send your answers to anyone.</p></div>
+  <div class="support-panel"><div><p class="question">Choose the option closest to how you feel.</p>
+    <div class="mood-options"><button data-mood="Good">😊<span>Good</span></button><button data-mood="Okay">😐<span>Okay</span></button><button data-mood="Not great">😟<span>Not great</span></button></div>
+    <p id="moodMsg" class="notice" aria-live="polite">Your selection is private in this local demo.</p></div>
+    <div class="support-links"><h3>Would you like to talk to someone?</h3><p>Choose a trusted person or an official support route available through your institution.</p><a href="#buddy" class="btn small">Talk to a peer</a><button class="btn small outline" id="counsellorBtn">Find counselling support</button><p class="fine">If you feel unsafe or need urgent help, contact local emergency services or your institution’s official support team. This prototype is not an emergency service.</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="brand"><span class="brandmark">H</span><span>HomeBridge <small>LPU</small></span></div><p>Far From Home · INT335 Design Thinking · P11</p><small>Student concept prototype · Not an official LPU service</small></footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
